@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  color: #e8e8e8;
+  background: #121212;
+}
+
+main {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.subtitle {
+  margin: 0 0 24px;
+  color: #999;
+  line-height: 1.5;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 500;
+}
+
+input[type="text"] {
+  padding: 8px 10px;
+  border: 1px solid #333;
+  border-radius: 4px;
+  background: #1e1e1e;
+  color: #f0f0f0;
+  font-size: 14px;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #6fcf6f;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background: #6fcf6f;
+  color: #111;
+  font-weight: 600;
+}
+
+button[type="button"] {
+  background: #2a2a2a;
+  color: #ccc;
+}
+
+.status {
+  min-height: 20px;
+  margin-top: 16px;
+  color: #6fcf6f;
+  font-size: 13px;
+}
+
+.status.error {
+  color: #e57373;
+}

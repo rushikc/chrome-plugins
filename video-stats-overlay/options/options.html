@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Stats Overlay — Settings</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Video Stats Overlay Settings</h1>
+      <p class="subtitle">Override default overlay values. Simulated stats (bitrate, FPS, buffer) update automatically.</p>
+
+      <form id="settings-form">
+        <label>
+          Unit ID
+          <input type="text" id="unitId" name="unitId" required />
+        </label>
+
+        <label>
+          Match name
+          <input type="text" id="matchName" name="matchName" required />
+        </label>
+
+        <div class="actions">
+          <button type="submit">Save</button>
+          <button type="button" id="reset">Reset to defaults</button>
+        </div>
+      </form>
+
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
