@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gemini Prompt Saver — Options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Gemini Prompt Saver</h1>
+      <p class="lede">
+        Import and export your prompt library as JSON. Sort defaults can be set below.
+      </p>
+
+      <section class="card">
+        <h2>Library</h2>
+        <p id="stats" class="muted">Loading…</p>
+        <div class="row">
+          <button type="button" id="export-json" class="btn primary">Export JSON</button>
+          <label class="btn ghost file-btn">
+            Import JSON
+            <input id="import-file" type="file" accept="application/json,.json" hidden />
+          </label>
+        </div>
+        <div class="row import-mode">
+          <label><input type="radio" name="import-mode" value="merge" checked /> Merge (update by id)</label>
+          <label><input type="radio" name="import-mode" value="replace" /> Replace all</label>
+        </div>
+        <button type="button" id="clear-all" class="btn danger ghost">Clear all prompts</button>
+      </section>
+
+      <section class="card">
+        <h2>Defaults</h2>
+        <label class="field">
+          Default sort
+          <select id="sort-by">
+            <option value="updatedAt">Recent</option>
+            <option value="createdAt">Created</option>
+            <option value="title">A–Z</option>
+            <option value="usageCount">Most used</option>
+            <option value="lastUsedAt">Last used</option>
+            <option value="favoritesFirst">Favorites first</option>
+          </select>
+        </label>
+        <button type="button" id="save-settings" class="btn primary">Save settings</button>
+      </section>
+
+      <p id="status" class="status" role="status"></p>
+    </main>
+    <script src="../shared/storage.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

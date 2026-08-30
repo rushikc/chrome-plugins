@@ -1,0 +1,22 @@
+html.gps-open {
+  --gps-panel-w: 384px;
+}
+
+html.gps-open body {
+  width: calc(100% - var(--gps-panel-w)) !important;
+  max-width: calc(100% - var(--gps-panel-w)) !important;
+  transform: translateZ(0);
+  overflow-x: hidden !important;
+  transition: width 0.22s ease, max-width 0.22s ease;
+  box-sizing: border-box !important;
+}
+
+#gps-host {
+  all: initial;
+  position: fixed !important;
+  inset: 0 auto 0 auto;
+  right: 0 !important;
+  z-index: 2147483646 !important;
+  pointer-events: none;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
